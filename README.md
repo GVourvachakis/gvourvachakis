@@ -1,21 +1,49 @@
 # Hi, I'm Georgios 👋🏼
 
-**Research software for noisy data and stiff equations.**
+**Research software for stochastic simulation, stiff equations and probabilistic learning.**
 
-I'm **Georgios Vourvachakis (Vakis)**, an independent researcher working across probabilistic machine learning, stochastic simulation, and numerical methods. I completed my MSc in Materials Science & Engineering (Computational Materials Science) at the University of Crete, with research at IACM and IESL, FORTH.
+I'm **Georgios Vourvachakis (Vakis)**, an independent researcher working on numerical methods for stochastic and stiff partial differential equations, probabilistic machine learning and generative modelling, almost surely in JAX. I build open, tested and citable research software, and my research interests are Sequential Monte Carlo, Bayesian inference for stochastic dynamical systems and numerical SDEs/SPDEs.
 
-## Selected work
+## Research software
 
-- **[TimeCausalVQVAE](https://github.com/GVourvachakis/TimeCausalVQVAE)** — Extending Time-Causal VAE baselines with causal VQ/RVQ tokenizers, autoregressive token priors, and path-risk diagnostics for market generation. [Python package](https://pypi.org/project/time-causal-vae/).
-- **[exponax-spde](https://github.com/GVourvachakis/exponax-spde)** — Stochastic Allen–Cahn solvers built on Exponax, with exponential Euler–Maruyama integration, Q-Wiener noise, ensemble utilities, and numerical validation in JAX.
+### [exponax-spde](https://github.com/GVourvachakis/exponax-spde): stochastic PDEs in JAX
 
-## MSc research
+[![PyPI](https://img.shields.io/pypi/v/exponax-spde)](https://pypi.org/project/exponax-spde/)
+[![Docs](https://img.shields.io/badge/docs-gvourvachakis.github.io%2Fexponax--spde-blue)](https://gvourvachakis.github.io/exponax-spde/)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24628654-blue)](https://doi.org/10.5281/zenodo.24628654)
+[![OpenSSF Best Practices](https://img.shields.io/cii/level/17335?label=best%20practices)](https://www.bestpractices.dev/projects/17335)
 
-**Surrogate Modelling for Damage Threshold Estimation in Ultrashort Laser-Metal Interactions**
+Author and maintainer. Stochastic steppers, ensembles and diagnostics built on [Exponax](https://github.com/Ceyron/exponax).
 
-Developed linear and nonlinear two-temperature-model solvers, including an IMEX Heun–Crank–Nicolson scheme with a strong Gauss–Seidel predictor, supported by stiffness and convergence studies. Built machine-learning surrogates for damage-threshold estimation.
+- **Schemes.** Exponential time differencing (ETDRK1–4) with the exact Ornstein–Uhlenbeck stochastic convolution, Itô Euler–Maruyama and Milstein schemes for multiplicative noise, and experimental higher-order stochastic Taylor corrections.
+- **Noise.** White and trace-class Q-Wiener forcing (coloured, Matérn, directional, correlated across fields) on periodic and Neumann/Dirichlet domains.
+- **Equations.** 20 stepper classes: Allen–Cahn, Cahn–Hilliard–Cook, Swift–Hohenberg, Kuramoto–Sivashinsky, Burgers, 2-D Navier–Stokes and Kolmogorov flow, Gray–Scott, Brusselator, Fisher–KPP, real and complex Ginzburg–Landau, Newell–Whitehead–Segel and the Oregonator.
+- **Statistics.** Keyed ensemble rollouts, structure factors and weak Richardson extrapolation, with experimental multilevel Monte Carlo, adaptive stepping and finite-lattice Wick renormalisation.
+- **Validation.** Exact pathwise and invariant-measure references and a Swift–Hohenberg → Ginzburg–Landau amplitude limit, with 1,102 recorded checks in a public evidence table.
 
-[Read the thesis](https://doi.org/10.5281/zenodo.21397082) · [Thesis and presentation source](https://github.com/GVourvachakis/surrogate-damage-threshold-thesis)
+Six PyPI releases (v0.2.0–v0.6.1) with Sigstore-signed artifacts and Zenodo archiving. A JOSS submission is planned for 2027.
+
+### [moljax](https://github.com/gogipav14/moljax): stiff PDEs, Newton–Krylov solvers and preconditioning in JAX
+
+Software co-author and maintainer, with [Dr. Gorgi Pavlov](https://www.linkedin.com/in/gorgi-pavlov/). The library paper is [*Comput. Phys. Commun.* **326**, 110205 (2026)](https://doi.org/10.1016/j.cpc.2026.110205). My work since August 2026, upstream and on [my fork](https://github.com/GVourvachakis/moljax):
+
+- **Operator diagnostics.** The `moljax.conditioning` subpackage: matrix-free field-of-values (numerical range) and pseudospectral diagnostics for preconditioned Jacobians through JAX `jvp`/`vjp`, non-normality rate estimates and a test of whether a preconditioner is adequate on the states a solver visits.
+- **Preconditioning studies.** Conditioning and GMRES convergence for porous-medium, Porous–Fisher, Brusselator and Schnakenberg problems, including stiffness- and reaction-aware preconditioners evaluated under pre-registered protocols.
+- **Adaptive time stepping.** Corrected controller error orders and step limiters, and robust embedded exponential Runge–Kutta pairs for adaptive exponential time differencing, with work-precision studies.
+
+A manuscript on this work is in preparation.
+
+### [TimeCausalVQVAE](https://github.com/GVourvachakis/TimeCausalVQVAE): causal generative models for financial time series
+
+Extends Time-Causal VAE baselines with causal VQ/RVQ tokenizers, autoregressive token priors and path-risk diagnostics for market generation. [Python package](https://pypi.org/project/time-causal-vae/).
+
+### Swin-CViTONet: probabilistic neural operators for parametric PDEs (ongoing)
+
+A continuous vision transformer with hierarchical Swin encoding and parameter conditioning, extended to probabilistic forecasts through multi-token mixture-density heads and conformal calibration.
+
+## Background
+
+MSc in Materials Science & Engineering (Computational Materials Science), University of Crete, 2026, with research at IACM and IESL, FORTH. Formulated axisymmetric, nonlinear Anisimov–Kapeliovich–Perel’man (AKP) two-temperature PDEs with temperature-dependent thermophysical/optical properties and ballistic transport, building IMEX-RK solvers and machine-learning surrogates for laser damage-threshold estimation. [Thesis](https://doi.org/10.5281/zenodo.21397082) · [Source](https://github.com/GVourvachakis/surrogate-damage-threshold-thesis)
 
 ## Tools
 
@@ -27,7 +55,7 @@ Developed linear and nonlinear two-temperature-model solvers, including an IMEX 
   <img src="https://raw.githubusercontent.com/scipy/scipy/main/doc/source/_static/logo.svg" alt="SciPy" title="SciPy" height="36" />
 </p>
 
-I'm particularly interested in neural differential equations, stochastic flows, and generative modeling for financial time series.
+I'm particularly interested in sequential Monte Carlo methods for SPDE-driven state-space models, parameter inference for stochastic dynamics, score-based generative modelling and deep learning approaches in Finance (among others...).
 
 ## 🔮 About the Avatar
 <details open>
