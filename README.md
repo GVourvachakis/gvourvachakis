@@ -19,7 +19,7 @@ Stochastic steppers, ensembles and diagnostics built on [Exponax](https://github
 - **Noise.** White and trace-class Q-Wiener forcing (coloured, Matérn, directional, correlated across fields) on periodic and Neumann/Dirichlet domains.
 - **Equations.** 20 stepper classes: Allen–Cahn, Cahn–Hilliard–Cook, Swift–Hohenberg, Kuramoto–Sivashinsky, Burgers, 2-D Navier–Stokes and Kolmogorov flow, Gray–Scott, Brusselator, Fisher–KPP, real and complex Ginzburg–Landau, Newell–Whitehead–Segel and the Oregonator.
 - **Statistics.** Ensemble rollouts, structure factors and weak Richardson extrapolation, with experimental multilevel Monte Carlo, adaptive stepping and finite-lattice Wick renormalisation.
-- **Validation.** Exact pathwise and invariant-measure references and a Swift–Hohenberg → Ginzburg–Landau amplitude limit, with 1,102 recorded checks in a public evidence table.
+- **Validation.** Exact pathwise and invariant-measure references and a Swift–Hohenberg → Ginzburg–Landau amplitude limit, with recorded checks in a public evidence table.
 
 PyPI releases with Sigstore-signed artifacts and Zenodo archiving. A JOSS submission is planned for 2027.
 
