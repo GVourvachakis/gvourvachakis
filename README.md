@@ -25,7 +25,7 @@ PyPI releases with Sigstore-signed artifacts and Zenodo archiving. A JOSS submis
 
 ### [moljax](https://github.com/gogipav14/moljax): stiff PDEs, Newton–Krylov solvers and preconditioning in JAX
 
-Software co-author and maintainer, with [Dr. Gorgi Pavlov](https://www.linkedin.com/in/gorgi-pavlov/). The library paper is [*Comput. Phys. Commun.* **326**, 110205 (2026)](https://doi.org/10.1016/j.cpc.2026.110205). My work since August 2026, upstream and on [my fork](https://github.com/GVourvachakis/moljax):
+Contributor and maintainer of [moljax](https://github.com/gogipav14/moljax), [Dr. Gorgi Pavlov](https://www.linkedin.com/in/gorgi-pavlov/)'s library ([Comput. Phys. Commun. 326, 110205, 2026](https://doi.org/10.1016/j.cpc.2026.110205). My work since August 2026, upstream and on [my fork](https://github.com/GVourvachakis/moljax):
 
 - **Operator diagnostics.** The `moljax.conditioning` subpackage: matrix-free field-of-values (numerical range) and pseudospectral diagnostics for preconditioned Jacobians through JAX `jvp`/`vjp`, non-normality rate estimates and a test of whether a preconditioner is adequate on the states a solver visits.
 - **Preconditioning studies.** Conditioning and GMRES convergence for porous-medium, Porous–Fisher, Brusselator and Schnakenberg problems, including stiffness- and reaction-aware preconditioners evaluated under pre-registered protocols.
