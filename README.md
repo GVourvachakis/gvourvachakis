@@ -55,7 +55,7 @@ MSc in Materials Science & Engineering (Computational Materials Science), Univer
   <img src="https://raw.githubusercontent.com/scipy/scipy/main/doc/source/_static/logo.svg" alt="SciPy" title="SciPy" height="36" />
 </p>
 
-I'm particularly interested in sequential Monte Carlo methods for SPDE-driven state-space models, parameter inference for stochastic dynamics, score-based generative modelling and deep learning approaches in Finance (among others...).
+I'm particularly interested in sequential Monte Carlo methods for SPDE-driven state-space models, parameter inference for stochastic dynamics, score-based generative modeling, and deep learning approaches in finance.
 
 ## 🔮 About the Avatar
 <details open>
