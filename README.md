@@ -1,6 +1,6 @@
 # Hi, I'm Georgios 👋🏼
 
-**Research software for stochastic simulation, stiff equations and probabilistic learning.**
+**Research software for stochastic simulation, stiff equations and probabilistic modeling.**
 
 I'm **Georgios Vourvachakis (Vakis)**, an independent researcher working on numerical methods for stochastic and stiff partial differential equations, probabilistic machine learning and generative modelling, almost surely in JAX. I build open, tested and citable research software, and my research interests are Sequential Monte Carlo, Bayesian inference for stochastic dynamical systems and numerical SDEs/SPDEs.
 
