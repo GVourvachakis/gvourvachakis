@@ -13,15 +13,15 @@ I'm **Georgios Vourvachakis (Vakis)**, an independent researcher working on nume
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24628654-blue)](https://doi.org/10.5281/zenodo.24628654)
 [![OpenSSF Best Practices](https://img.shields.io/cii/level/17335?label=best%20practices)](https://www.bestpractices.dev/projects/17335)
 
-Author and maintainer. Stochastic steppers, ensembles and diagnostics built on [Exponax](https://github.com/Ceyron/exponax).
+Stochastic steppers, ensembles and diagnostics built on [Exponax](https://github.com/Ceyron/exponax).
 
 - **Schemes.** Exponential time differencing (ETDRK1–4) with the exact Ornstein–Uhlenbeck stochastic convolution, Itô Euler–Maruyama and Milstein schemes for multiplicative noise, and experimental higher-order stochastic Taylor corrections.
 - **Noise.** White and trace-class Q-Wiener forcing (coloured, Matérn, directional, correlated across fields) on periodic and Neumann/Dirichlet domains.
 - **Equations.** 20 stepper classes: Allen–Cahn, Cahn–Hilliard–Cook, Swift–Hohenberg, Kuramoto–Sivashinsky, Burgers, 2-D Navier–Stokes and Kolmogorov flow, Gray–Scott, Brusselator, Fisher–KPP, real and complex Ginzburg–Landau, Newell–Whitehead–Segel and the Oregonator.
-- **Statistics.** Keyed ensemble rollouts, structure factors and weak Richardson extrapolation, with experimental multilevel Monte Carlo, adaptive stepping and finite-lattice Wick renormalisation.
+- **Statistics.** Ensemble rollouts, structure factors and weak Richardson extrapolation, with experimental multilevel Monte Carlo, adaptive stepping and finite-lattice Wick renormalisation.
 - **Validation.** Exact pathwise and invariant-measure references and a Swift–Hohenberg → Ginzburg–Landau amplitude limit, with 1,102 recorded checks in a public evidence table.
 
-Six PyPI releases (v0.2.0–v0.6.1) with Sigstore-signed artifacts and Zenodo archiving. A JOSS submission is planned for 2027.
+PyPI releases with Sigstore-signed artifacts and Zenodo archiving. A JOSS submission is planned for 2027.
 
 ### [moljax](https://github.com/gogipav14/moljax): stiff PDEs, Newton–Krylov solvers and preconditioning in JAX
 
